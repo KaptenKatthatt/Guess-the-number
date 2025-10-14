@@ -1,6 +1,5 @@
 "use strict";
 
-// 🔮 Skriv din kod här
 let guessedNbr = null;
 let tries = 0;
 let highscore = null;
@@ -40,7 +39,7 @@ function highscoreList(tries) {
   }
 }
 
-alert(`Första numret är ${randomNbr}`);
+// alert(`The first nbr is ${randomNbr}`);
 
 while (wannaContinue) {
   guessedNbr = inputCheck(
