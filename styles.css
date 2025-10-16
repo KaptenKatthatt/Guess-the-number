@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Courier New", Courier, monospace;
+  background-color: lightcyan;
+  margin: 0;
+  padding: 0;
+}
+.counter-container {
+  height: 50%;
+  width: 50%;
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 150px;
+}
+
+.output {
+  height: 100px;
+  width: 300px;
+  background: #f08080;
+  font-size: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 15px;
+  /* border: 10px dotted; */
+  /* animation: blink 2.5s ease-in-out infinite; */
+}
+
+.input {
+  border: 2px solid lightgray;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  font-size: 20px;
+  padding: 10px;
+  width: 50px;
+  margin-top: 10px;
+  text-align: center;
+  background-color: rgb(221, 246, 255);
+}
+
+@keyframes blink {
+  0% {
+    /* opacity: 0; */
+    border-color: transparent;
+
+    /* scale: 0; */
+  }
+  50% {
+    border-color: lightgoldenrodyellow;
+  }
+  100% {
+    border-color: transparent;
+    /* opacity: 1; */
+    /* scale: 1; */
+  }
+}
+
+.submit {
+  margin: 20px;
+  background-color: lightcoral;
+  color: rgb(255, 244, 188);
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: 800;
+  font-size: 30px;
+}
+.submit:active {
+  transform: scale(0.95);
+  color: rgb(255, 223, 187);
+}
+.submit:hover {
+  background-color: rgba(240, 128, 128, 0.795);
+}
+
+.section-wrapper {
+  position: relative;
+  margin-top: 200px;
+}
+
+.wave-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  transform: rotate(180deg);
+}
+
+.wave-top svg {
+  position: relative;
+  display: block;
+  width: calc(113% + 1.3px);
+  height: 123px;
+}
+
+.wave-top .shape-fill {
+  fill: #f08080;
+}
+
+.wave-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.wave-bottom svg {
+  position: relative;
+  display: block;
+  width: calc(153% + 1.3px);
+  height: 183px;
+}
+
+.wave-bottom .shape-fill {
+  fill: #f08080;
+}
